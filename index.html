@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Love of My Life — Bobby’s Version</title>
+  <meta name="description" content="Ein kleines Geburtstagsständchen von Bobby." />
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    body {
+      background: #14100c;
+      color: #f3ece0;
+      font-family: Georgia, "Times New Roman", serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100svh;
+      padding: env(safe-area-inset-top) 16px env(safe-area-inset-bottom);
+      gap: 14px;
+      text-align: center;
+    }
+    header h1 { font-size: clamp(20px, 5vw, 30px); margin: 0; font-weight: 700; letter-spacing: .3px; }
+    header p { margin: 4px 0 0; font-style: italic; color: #c8975f; font-size: clamp(13px, 3.4vw, 16px); }
+    .player {
+      width: min(100%, 460px);
+      aspect-ratio: 9 / 16;
+      max-height: 78svh;
+      background: #000;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 10px 40px rgba(0,0,0,.55);
+    }
+    video { width: 100%; height: 100%; object-fit: contain; display: block; background: #000; }
+    footer { font-size: 12px; color: #8c8073; font-style: italic; }
+    a.dl { color: #c8975f; text-decoration: none; border-bottom: 1px dotted #c8975f; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Love of My Life</h1>
+    <p>Bobby’s Version</p>
+  </header>
+
+  <div class="player">
+    <!-- Dateiname muss exakt (Groß-/Kleinschreibung!) zur hochgeladenen Videodatei passen -->
+    <video controls playsinline preload="metadata" poster="poster.jpg">
+      <source src="Love_of_my_Life_Bobbys_Version.mp4" type="video/mp4" />
+      Dein Browser kann dieses Video nicht abspielen —
+      <a class="dl" href="Love_of_my_Life_Bobbys_Version.mp4">hier herunterladen</a>.
+    </video>
+  </div>
+
+  <footer>♥ &nbsp;(c) Music by Queen · Lyrics by Bobby</footer>
+</body>
+</html>
